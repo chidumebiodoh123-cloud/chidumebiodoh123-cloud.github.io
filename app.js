@@ -1,21 +1,43 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // Mobile menu toggle
+  // Mobile drawer toggle
   const menuToggle = document.getElementById("menuToggle");
-  const navLinks = document.getElementById("navLinks");
-  if (menuToggle && navLinks) {
+  const mobileDrawer = document.getElementById("mobileDrawer");
+  if (menuToggle && mobileDrawer) {
     menuToggle.addEventListener("click", () => {
-      const open = navLinks.classList.toggle("open");
+      const open = mobileDrawer.classList.toggle("open");
       menuToggle.setAttribute("aria-expanded", String(open));
     });
-    navLinks.querySelectorAll("a").forEach((link) => {
+    mobileDrawer.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
-        navLinks.classList.remove("open");
+        mobileDrawer.classList.remove("open");
         menuToggle.setAttribute("aria-expanded", "false");
       });
     });
   }
 
-  // Representative Code Tabs (adapted directly from project pipelines)
+  // Active rail link on scroll
+  const railLinks = document.querySelectorAll(".rail-nav a");
+  const sections = Array.from(railLinks)
+    .map((a) => document.querySelector(a.getAttribute("href")))
+    .filter(Boolean);
+
+  if (sections.length) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            railLinks.forEach((link) => {
+              link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
+            });
+          }
+        });
+      },
+      { rootMargin: "-30% 0px -55% 0px" }
+    );
+    sections.forEach((sec) => observer.observe(sec));
+  }
+
+  // Code Terminal Tabs
   const codeDisplay = document.getElementById("codeDisplay");
   const codeButtons = document.querySelectorAll("[data-code]");
 
@@ -64,7 +86,7 @@ DIVIDE (
     excel: `/* Cross-tool reconciliation & audit checks */
 
 1. Olist Revenue Orders & Revenue (Olist_Excel_Prototype.xlsx):
-   =COUNTIFS(fact_orders[is_revenue_order], 1)              -> 98,199
+   =COUNTIFS(fact_orders[is_revenue_order], 1)                         -> 98,199
    =SUMIFS(fact_orders[items_value], fact_orders[is_revenue_order], 1) -> R$ 13,494,400.74
 
 2. Online Retail Financial Bridge (Online_Retail_Cleaning_Report.xlsx):

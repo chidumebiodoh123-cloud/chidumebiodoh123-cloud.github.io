@@ -4,314 +4,306 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chidumebi Destiny Odoh — Data &amp; Business Analyst</title>
-  <meta name="description" content="Portfolio of Chidumebi Destiny Odoh — Data & Business Analyst and Pharmacy (D.Pharm) student at UNN using SQL, Python, Excel, and Power BI.">
+  <meta name="description" content="Portfolio of Chidumebi Destiny Odoh — Data & Business Analyst using SQL, Python, Power BI, and Excel across e-commerce, retail time-series, and data quality audits.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <div class="brand-monogram" aria-hidden="true">CO</div>
-        <div class="brand-text">
-          Chidumebi Destiny Odoh
-          <span>Data &amp; Business Analyst · Enugu</span>
-        </div>
-      </a>
-
-      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
-        <a href="#work">Case Studies</a>
-        <a href="#approach">Approach</a>
-        <a href="#credentials">Skills &amp; Background</a>
-        <a href="cv.html">CV</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="nav-actions">
-        <a class="btn btn-secondary btn-sm" href="Chidumebi_Destiny_Odoh_CV.pdf" download>Download CV</a>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  <!-- Mobile Top Navigation -->
+  <header class="mobile-bar">
+    <div style="display:flex; align-items:center; gap:0.65rem;">
+      <div class="rail-monogram" style="width:34px; height:34px; font-size:0.86rem;" aria-hidden="true">CO</div>
+      <div>
+        <div style="font-family:var(--font-display); font-weight:600; font-size:0.94rem;">Chidumebi Destiny Odoh</div>
+        <div style="font-size:0.72rem; color:#99b8b1;">Data &amp; Business Analyst</div>
       </div>
     </div>
+    <button class="mobile-menu-btn" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
   </header>
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+    <a href="#overview">Overview</a>
+    <a href="#work">Case Studies</a>
+    <a href="#approach">Pipeline &amp; Code</a>
+    <a href="#credentials">Background &amp; Skills</a>
+    <a href="#contact">Contact</a>
+    <a href="cv.html">One-Page CV</a>
+    <a href="Chidumebi_Destiny_Odoh_CV.pdf" download>Download CV (PDF)</a>
+  </nav>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="kicker">Data &amp; Business Analyst · D.Pharm (UNN, 2027)</div>
-          <h1>I turn messy operational data into reconciled, decision-ready answers.</h1>
-          <p class="hero-lead">
-            I'm <strong>Chidumebi Destiny Odoh</strong>, a Pharmacy (D.Pharm) student at the University of Nigeria, Nsukka and Data Analyst based in Enugu, Nigeria. Using <strong>SQL, Python, Excel, and Power BI</strong>, I audit raw records, reconcile KPIs across tools, and uncover what drives revenue, fulfilment, and growth.
-          </p>
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="#work">Selected Case Studies</a>
-            <a class="btn btn-secondary" href="cv.html">View One-Page CV</a>
-            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
-          </div>
-          <div class="hero-metrics">
-            <div>
-              <strong>98,199</strong>
-              <span>Orders modelled across 8 Olist tables</span>
-            </div>
-            <div>
-              <strong>541,909</strong>
-              <span>Retail invoice lines audited &amp; reconciled</span>
-            </div>
-            <div>
-              <strong>35 Years</strong>
-              <span>US Census retail series analysed (1992–2026)</span>
-            </div>
+  <div class="app-shell">
+    <!-- Sticky Left Sidebar Rail -->
+    <aside class="side-rail" aria-label="Portfolio navigation and actions">
+      <div>
+        <div class="rail-brand">
+          <div class="rail-monogram" aria-hidden="true">CO</div>
+          <div>
+            <div class="rail-name">Chidumebi D. Odoh</div>
+            <span class="rail-role">Data &amp; Business Analyst</span>
           </div>
         </div>
 
-        <aside class="profile-card" aria-label="Analyst profile snapshot">
-          <div class="profile-card-head">
-            <div class="brand-monogram profile-badge" aria-hidden="true">CO</div>
-            <div>
-              <strong>Chidumebi Destiny Odoh</strong>
-              <span>Enugu, Nigeria · Remote &amp; On-Site</span>
-            </div>
-          </div>
-          <ul class="profile-list">
-            <li>
-              <span>Core Stack</span>
-              <strong>SQL · Python · Excel · Power BI</strong>
-            </li>
-            <li>
-              <span>Olist Reconciliation</span>
-              <strong>SQLite = Excel = Power BI (7/7 KPIs)</strong>
-            </li>
-            <li>
-              <span>Automated QA</span>
-              <strong>15 SQL + 12 Python checks (0 errors)</strong>
-            </li>
-            <li>
-              <span>Experience</span>
-              <strong>KPI Reporting &amp; Operations (3+ yrs)</strong>
-            </li>
-            <li>
-              <span>Education</span>
-              <strong>D.Pharm, UNN (2021–2027)</strong>
-            </li>
-          </ul>
-        </aside>
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          Open to Analyst Roles
+        </div>
+
+        <nav class="rail-nav" aria-label="Primary navigation">
+          <a href="#overview">Overview <span class="nav-num">01</span></a>
+          <a href="#work">Case Studies <span class="nav-num">02</span></a>
+          <a href="#approach">Pipeline &amp; Code <span class="nav-num">03</span></a>
+          <a href="#credentials">Background &amp; Skills <span class="nav-num">04</span></a>
+          <a href="#contact">Contact <span class="nav-num">05</span></a>
+        </nav>
       </div>
-    </section>
 
-    <!-- Key Findings Summary -->
-    <section class="section section-surface">
-      <div class="container numbers-grid">
-        <div>
-          <div class="kicker">Key Finding · Olist E-Commerce Study</div>
-          <h2 class="section-title">6.7% of deliveries arrived late—yet drove 32.5% of all 1- and 2-star reviews.</h2>
-          <p style="color: var(--ink-muted); margin: 0;">
-            Modelling 8 relational marketplace tables in SQLite, Excel, and Power BI showed how delivery delays erode satisfaction, where revenue concentrates among top sellers, and why repeat purchase rates stay low.
-          </p>
-        </div>
-
-        <div class="numbers-list" aria-label="Olist marketplace headline numbers">
-          <div class="number-row">
-            <span>Item Revenue Analysed (98,199 orders)</span>
-            <strong>R$13.49M</strong>
-          </div>
-          <div class="number-row">
-            <span>Average Order Value (R$2.24M freight)</span>
-            <strong>R$137.42</strong>
-          </div>
-          <div class="number-row alert">
-            <span>Avg Review Score (On-Time vs. &gt;7 Days Late)</span>
-            <strong>4.29 → 1.70</strong>
-          </div>
-          <div class="number-row">
-            <span>Share of 1–2 Star Reviews from Late Orders</span>
-            <strong>32.5%</strong>
-          </div>
-          <div class="number-row">
-            <span>Top 10% Seller Revenue Share (306 sellers)</span>
-            <strong>67.5%</strong>
-          </div>
-        </div>
+      <div class="rail-footer">
+        <div class="rail-meta">Enugu, Nigeria · Remote &amp; On-Site<br>D.Pharm Candidate, UNN (2027)</div>
+        <a class="btn btn-bright btn-sm" href="cv.html">View One-Page CV</a>
+        <a class="btn btn-dark-outline btn-sm" href="Chidumebi_Destiny_Odoh_CV.pdf" download>Download CV (PDF)</a>
       </div>
-    </section>
+    </aside>
 
-    <!-- Selected Case Studies -->
-    <section class="section" id="work">
-      <div class="container">
-        <div class="kicker">Selected Work</div>
-        <h2 class="section-title">Data analytics case studies</h2>
-        <p class="section-lead">Each project pairs raw-data auditing and reproducible code with cross-tool reconciliation and practical business recommendations.</p>
+    <!-- Main Scrollable Canvas -->
+    <main class="main-canvas">
+      <!-- Hero Obsidian Banner -->
+      <section id="overview">
+        <div class="hero-banner">
+          <div class="eyebrow">SQL · Python · Power BI · Excel</div>
+          <h1>Audited data pipelines &amp; KPI reporting you can verify.</h1>
+          <p>
+            I'm <strong>Chidumebi Destiny Odoh</strong>, a Data &amp; Business Analyst and Doctor of Pharmacy (D.Pharm) student at the University of Nigeria, Nsukka. I build star-schema databases, run automated data quality checks, and reconcile numbers identically across SQL, Python, Excel, and Power BI.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-bright" href="#work">Explore Case Studies</a>
+            <a class="btn btn-dark-outline" href="#approach">Inspect SQL &amp; Python</a>
+            <a class="btn btn-dark-outline" href="#contact">Contact Me</a>
+          </div>
+        </div>
 
-        <!-- Case 1: Olist -->
-        <article class="case-item">
-          <div class="case-header">
-            <div>
-              <div class="case-type">Full-Stack Analytics · SQL (SQLite), Excel &amp; Power BI</div>
-              <h3>Olist E-Commerce: Revenue, Seller &amp; Delivery Performance</h3>
+        <!-- 3 KPI Tiles -->
+        <div class="kpi-strip">
+          <div class="kpi-tile">
+            <strong>98,199</strong>
+            <span>Olist revenue orders modelled across 8 SQLite tables (R$13.49M)</span>
+          </div>
+          <div class="kpi-tile">
+            <strong>541,909</strong>
+            <span>UK retail invoice lines audited with penny-exact Excel reconciliation</span>
+          </div>
+          <div class="kpi-tile">
+            <strong>35 Years</strong>
+            <span>US Census monthly retail series tidied &amp; verified (2,094 annual totals)</span>
+          </div>
+        </div>
+
+        <!-- 4-Card Flagship Insight Strip -->
+        <div class="insight-band">
+          <div class="insight-band-head">
+            <h2>Flagship Finding · Olist Delivery vs. Customer Ratings</h2>
+            <span style="font-size:0.82rem; color:var(--ink-subtle);">Reconciled across SQLite, Excel &amp; Power BI DAX</span>
+          </div>
+          <div class="insight-grid">
+            <div class="insight-stat">
+              <strong>R$13.49M</strong>
+              <span>Item revenue across 98,199 orders (R$137.42 AOV)</span>
             </div>
-            <a class="btn btn-secondary btn-sm" href="https://github.com/chidumebiodoh123-cloud/olist-ecommerce-analytics" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+            <div class="insight-stat alert">
+              <strong>4.29 → 1.70</strong>
+              <span>Avg review score drop (on-time vs. &gt;7 days late)</span>
+            </div>
+            <div class="insight-stat">
+              <strong>32.5%</strong>
+              <span>Share of 1–2 star reviews from the 6.7% late orders</span>
+            </div>
+            <div class="insight-stat">
+              <strong>67.5%</strong>
+              <span>Revenue share held by top 10% sellers (3.04% repeat buyers)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Case Studies -->
+      <section class="section-block" id="work">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">02 / Case Studies</div>
+            <h2 class="section-title">Selected Analytics Projects</h2>
+            <p class="section-sub">Three end-to-end projects covering relational modeling, time-series exploration, and transaction-level financial reconciliation.</p>
+          </div>
+        </div>
+
+        <!-- Project 1: Olist -->
+        <article class="project-card">
+          <div class="project-top">
+            <div>
+              <div class="tag-row">
+                <span class="tool-tag">SQLite</span>
+                <span class="tool-tag">Power BI (DAX)</span>
+                <span class="tool-tag">Excel</span>
+                <span class="tool-tag">Python ETL</span>
+              </div>
+              <h3>Olist E-Commerce: Full-Stack Marketplace Analytics</h3>
+            </div>
+            <a class="btn btn-outline btn-sm" href="https://github.com/chidumebiodoh123-cloud/olist-ecommerce-analytics" target="_blank" rel="noopener noreferrer">View GitHub Repo ↗</a>
           </div>
 
-          <div class="case-body">
-            <div>
-              <div class="case-summary-block">
-                <h4>Business Question</h4>
-                <p>Which categories, regions, and sellers drive marketplace revenue across 98,199 orders, and how strongly does delivery lateness affect customer review scores?</p>
-              </div>
-              <div class="case-summary-block">
-                <h4>Method &amp; Data Hygiene</h4>
-                <p>Built a Python ETL pipeline into an 8-table SQLite star schema (<code>sql/01_schema.sql</code>), enforced 15 zero-violation integrity checks, prevented a +4.5% payment-to-item join trap by aggregating payments to order grain, and reconciled all 7 headline KPIs identically across SQL, Excel formulas, and Power BI DAX.</p>
-              </div>
-              <div class="case-summary-block">
-                <h4>Findings &amp; Recommendations</h4>
-              </div>
-              <ul class="case-bullets">
-                <li><strong>Delivery drives ratings:</strong> On-time orders average <strong>4.29</strong>, 1–7 days late drop to <strong>2.71</strong>, and &gt;7 days late fall to <strong>1.70</strong> (<strong>79.3%</strong> 1–2 star rate).</li>
-                <li><strong>Concentration &amp; retention:</strong> Top 10% of sellers generate <strong>67.5%</strong> of revenue; São Paulo leads at <strong>38.3%</strong> (8.8-day delivery vs. 19.3 days in Bahia), while repeat buying is only <strong>3.04%</strong>.</li>
-                <li><strong>Peak planning:</strong> Black Friday (24 Nov 2017) reached <strong>4.7x</strong> average daily November volume; recommended SLA escalation for &gt;7-day delays, carrier audits in lagging states, and post-purchase retention trials.</li>
+          <div class="project-3col">
+            <div class="project-box">
+              <h4>Business Question</h4>
+              <p>Which categories, Brazilian states, and sellers drive marketplace revenue across 98,199 orders, and how does late delivery impact customer review scores?</p>
+            </div>
+            <div class="project-box">
+              <h4>Architecture &amp; QA</h4>
+              <p>Loaded 8 CSVs into a SQLite star schema (<code>01_schema.sql</code>), passed 15 integrity checks, prevented a +4.5% payment-item join inflation bug, and reconciled 7 headline KPIs identically in SQL, Excel, and Power BI.</p>
+            </div>
+            <div class="project-box">
+              <h4>Findings &amp; Actions</h4>
+              <ul>
+                <li>Late orders (&gt;7 days) average <strong>1.70</strong> stars (<strong>79.3%</strong> 1–2 stars) vs. <strong>4.29</strong> on time.</li>
+                <li>São Paulo leads revenue (<strong>38.3%</strong>, 8.8d delivery vs. 19.3d in Bahia); Nov 2017 Black Friday hit <strong>4.7x</strong> daily volume.</li>
+                <li>Recommended SLA escalation for &gt;7d delays, regional carrier audits, and retention trials (3.04% baseline).</li>
               </ul>
             </div>
+          </div>
 
-            <div class="figure-stack">
-              <figure class="figure-card" style="margin: 0;">
-                <button class="figure-btn" type="button" data-lightbox-src="assets/olist-executive-overview.png" data-lightbox-title="Olist Power BI — Executive Overview" data-lightbox-desc="Monthly revenue trajectory, top product categories, and state-level revenue distribution across Brazil.">
-                  <img src="assets/olist-executive-overview.png" alt="Olist Power BI Executive Overview dashboard">
-                </button>
-                <figcaption class="figure-caption">
-                  <span>Fig 1. Power BI: Executive Overview</span>
-                  <span>Click to enlarge</span>
-                </figcaption>
-              </figure>
-
-              <div class="figure-grid-2">
-                <figure class="figure-card" style="margin: 0;">
-                  <button class="figure-btn" type="button" data-lightbox-src="assets/olist-category-seller.png" data-lightbox-title="Olist Power BI — Category & Seller Performance" data-lightbox-desc="Top 10 sellers by Item Revenue and category share breakdown reconciling to R$13,494,400.74.">
-                    <img src="assets/olist-category-seller.png" alt="Olist Power BI Category and Seller Performance dashboard">
-                  </button>
-                  <figcaption class="figure-caption">
-                    <span>Fig 2. Category &amp; Seller Performance</span>
-                    <span>Enlarge</span>
-                  </figcaption>
-                </figure>
-
-                <figure class="figure-card" style="margin: 0;">
-                  <button class="figure-btn" type="button" data-lightbox-src="assets/olist-delivery-satisfaction.png" data-lightbox-title="Olist Power BI — Delivery & Customer Satisfaction" data-lightbox-desc="Review score drop across delivery lateness buckets alongside state-level delivery days and late rates.">
-                    <img src="assets/olist-delivery-satisfaction.png" alt="Olist Power BI Delivery and Satisfaction dashboard">
-                  </button>
-                  <figcaption class="figure-caption">
-                    <span>Fig 3. Delivery &amp; Satisfaction</span>
-                    <span>Enlarge</span>
-                  </figcaption>
-                </figure>
-              </div>
-            </div>
+          <div class="gallery-3">
+            <figure class="figure-tile">
+              <button class="figure-btn" type="button" data-lightbox-src="assets/olist-executive-overview.png" data-lightbox-title="Olist Power BI — Executive Overview" data-lightbox-desc="Monthly revenue trajectory, top categories, and state-level revenue distribution.">
+                <img src="assets/olist-executive-overview.png" alt="Olist Power BI Executive Overview">
+              </button>
+              <figcaption class="figure-caption">
+                <span>1. Executive Overview</span>
+                <span>Zoom ↗</span>
+              </figcaption>
+            </figure>
+            <figure class="figure-tile">
+              <button class="figure-btn" type="button" data-lightbox-src="assets/olist-category-seller.png" data-lightbox-title="Olist Power BI — Category & Seller Performance" data-lightbox-desc="Top 10 sellers and category share breakdown reconciling to R$13,494,400.74.">
+                <img src="assets/olist-category-seller.png" alt="Olist Power BI Category and Seller Performance">
+              </button>
+              <figcaption class="figure-caption">
+                <span>2. Category &amp; Seller Mix</span>
+                <span>Zoom ↗</span>
+              </figcaption>
+            </figure>
+            <figure class="figure-tile">
+              <button class="figure-btn" type="button" data-lightbox-src="assets/olist-delivery-satisfaction.png" data-lightbox-title="Olist Power BI — Delivery & Customer Satisfaction" data-lightbox-desc="Review score drop across delivery lateness buckets and regional delivery days.">
+                <img src="assets/olist-delivery-satisfaction.png" alt="Olist Power BI Delivery and Satisfaction">
+              </button>
+              <figcaption class="figure-caption">
+                <span>3. Delivery &amp; Ratings</span>
+                <span>Zoom ↗</span>
+              </figcaption>
+            </figure>
           </div>
         </article>
 
-        <!-- Case 2: US Census Retail EDA -->
-        <article class="case-item">
-          <div class="case-header">
+        <!-- Project 2: US Census Retail EDA (Chart-First Split Card) -->
+        <article class="project-card">
+          <div class="project-top">
             <div>
-              <div class="case-type">Time-Series &amp; Mix EDA · Python (pandas, matplotlib, seaborn)</div>
-              <h3>US Retail Sales: 35-Year Structural Shift &amp; Seasonality (1992–2026)</h3>
+              <div class="tag-row">
+                <span class="tool-tag">Python</span>
+                <span class="tool-tag">pandas</span>
+                <span class="tool-tag">matplotlib / seaborn</span>
+                <span class="tool-tag">Time-Series EDA</span>
+              </div>
+              <h3>US Retail Sales: 35-Year Structural Shift &amp; Seasonality (1992–Sep 2026)</h3>
             </div>
-            <a class="btn btn-secondary btn-sm" href="https://github.com/chidumebiodoh123-cloud/census-retail-eda" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+            <a class="btn btn-outline btn-sm" href="https://github.com/chidumebiodoh123-cloud/census-retail-eda" target="_blank" rel="noopener noreferrer">View GitHub Repo ↗</a>
           </div>
 
-          <div class="case-body">
-            <div>
-              <div class="case-summary-block">
-                <h4>Business Question</h4>
-                <p>Which U.S. retail categories drove post-2019 growth, how does category seasonality vary, and how did the 2020 shock differ from 2008?</p>
-              </div>
-              <div class="case-summary-block">
-                <h4>Method &amp; Validation</h4>
-                <p>Wrote <code>tidy_mrts.py</code> to reshape 35 annual wide Census sheets (Jan 1992–Sep 2026) into one tidy table, preserving suppressed <code>(S)</code> and <code>(NA)</code> values without coercing to zero. Recomputed all <strong>2,094</strong> yearly category totals against the published <code>TOTAL</code> column (exact match) and isolated <strong>13 mutually exclusive subsectors</strong> to avoid ~8x hierarchy double-counting.</p>
-              </div>
-              <div class="case-summary-block">
-                <h4>Key Findings &amp; Scope</h4>
-              </div>
-              <ul class="case-bullets">
-                <li><strong>Uneven nominal growth:</strong> Total sales grew <strong>41.8%</strong> since 2019 (<strong>5.4% CAGR</strong>), led by nonstore retailers (<strong>+103.5%</strong>, +5.0 pp share) while electronics (<strong>+1.8%</strong>) and furniture (<strong>+7.3%</strong>) stagnated.</li>
-                <li><strong>Shock comparison:</strong> 2020 dropped deeper than 2008 (<strong>-22.1%</strong> vs. <strong>-13.0%</strong>) but recovered in <strong>6 months</strong> instead of <strong>41 months</strong>.</li>
-                <li><strong>Polarized seasonality:</strong> December hits <strong>1.56x</strong> average in clothing and <strong>1.43x</strong> in nonstore, while gasoline (<strong>0.95x</strong>) and building materials (<strong>0.93x</strong>) peak in summer/spring. Clearly scoped as nominal USD with preliminary Sep 2026 figures.</li>
-              </ul>
-            </div>
-
-            <div class="figure-grid-2">
-              <figure class="figure-card" style="margin: 0;">
-                <button class="figure-btn" type="button" data-lightbox-src="assets/census-shock-comparison.png" data-lightbox-title="2008 Financial Crisis vs. 2020 Pandemic Shock" data-lightbox-desc="Indexed sales from pre-shock peak (100): 2020 dropped -22.1% and recovered in 6 months vs. -13.0% and 41 months in 2008.">
-                  <img src="assets/census-shock-comparison.png" alt="2008 vs 2020 retail shock recovery comparison">
+          <div class="split-card">
+            <div class="gallery-2">
+              <figure class="figure-tile">
+                <button class="figure-btn" type="button" data-lightbox-src="assets/census-shock-comparison.png" data-lightbox-title="2008 Financial Crisis vs. 2020 Pandemic Shock" data-lightbox-desc="2020 fell -22.1% and recovered in 6 months vs. -13.0% and 41 months in 2008.">
+                  <img src="assets/census-shock-comparison.png" alt="2008 vs 2020 retail shock recovery">
                 </button>
                 <figcaption class="figure-caption">
-                  <span>Fig 1. Shock Recovery</span>
-                  <span>Enlarge</span>
+                  <span>Shock Recovery</span>
+                  <span>Zoom ↗</span>
                 </figcaption>
               </figure>
-
-              <figure class="figure-card" style="margin: 0;">
+              <figure class="figure-tile">
                 <button class="figure-btn" type="button" data-lightbox-src="assets/census-growth-subsector.png" data-lightbox-title="Nominal CAGR by Retail Subsector (2019–2026)" data-lightbox-desc="Nonstore retailers grew at 11.2% CAGR—more than twice the 5.4% total retail pace.">
-                  <img src="assets/census-growth-subsector.png" alt="Compound annual growth rate by retail subsector">
+                  <img src="assets/census-growth-subsector.png" alt="Subsector nominal CAGR">
                 </button>
                 <figcaption class="figure-caption">
-                  <span>Fig 2. Subsector CAGR</span>
-                  <span>Enlarge</span>
+                  <span>Subsector CAGR</span>
+                  <span>Zoom ↗</span>
                 </figcaption>
               </figure>
+              <figure class="figure-tile">
+                <button class="figure-btn" type="button" data-lightbox-src="assets/census-nonstore-share.png" data-lightbox-title="Nonstore Retailers Market Share (1992–Sep 2026)" data-lightbox-desc="Share climbed from 3.4% (1992) to 11.6% (2019) and 17.0% (Sep 2026, preliminary).">
+                  <img src="assets/census-nonstore-share.png" alt="Nonstore share of total retail sales">
+                </button>
+                <figcaption class="figure-caption">
+                  <span>Nonstore Share</span>
+                  <span>Zoom ↗</span>
+                </figcaption>
+              </figure>
+              <figure class="figure-tile">
+                <button class="figure-btn" type="button" data-lightbox-src="assets/census-seasonality-heatmap.png" data-lightbox-title="Category Monthly Seasonality Heatmap" data-lightbox-desc="Not-adjusted seasonal index showing December peaks for discretionary retail vs. spring/summer for building materials and gasoline.">
+                  <img src="assets/census-seasonality-heatmap.png" alt="Seasonality heatmap across 13 subsectors">
+                </button>
+                <figcaption class="figure-caption">
+                  <span>Seasonality Heatmap</span>
+                  <span>Zoom ↗</span>
+                </figcaption>
+              </figure>
+            </div>
 
-              <figure class="figure-card" style="margin: 0;">
-                <button class="figure-btn" type="button" data-lightbox-src="assets/census-nonstore-share.png" data-lightbox-title="Nonstore Retailers Share of Total Sales (1992–Sep 2026)" data-lightbox-desc="Nonstore share rose from 3.4% in 1992 to 11.6% in 2019 and 17.0% by Sep 2026 (preliminary).">
-                  <img src="assets/census-nonstore-share.png" alt="Nonstore retail share of sales 1992 to 2026">
-                </button>
-                <figcaption class="figure-caption">
-                  <span>Fig 3. Nonstore Share</span>
-                  <span>Enlarge</span>
-                </figcaption>
-              </figure>
-
-              <figure class="figure-card" style="margin: 0;">
-                <button class="figure-btn" type="button" data-lightbox-src="assets/census-seasonality-heatmap.png" data-lightbox-title="Monthly Seasonality Index by Subsector" data-lightbox-desc="Not-adjusted seasonal indexes showing December peaks for discretionary retail vs. spring/summer peaks for building materials and gasoline.">
-                  <img src="assets/census-seasonality-heatmap.png" alt="Monthly seasonality heatmap across 13 subsectors">
-                </button>
-                <figcaption class="figure-caption">
-                  <span>Fig 4. Seasonality Heatmap</span>
-                  <span>Enlarge</span>
-                </figcaption>
-              </figure>
+            <div style="display:grid; gap:0.9rem;">
+              <div class="project-box">
+                <h4>Preparation &amp; Reconciliation</h4>
+                <p>Built <code>tidy_mrts.py</code> to reshape 35 annual Census Excel sheets into a tidy dataset while keeping suppressed <code>(S)</code> and <code>(NA)</code> values as missing rather than zero. Recomputed all <strong>2,094</strong> yearly totals against published totals (exact match) and used 13 mutually exclusive subsectors to avoid ~8x hierarchy double-counting.</p>
+              </div>
+              <div class="project-box">
+                <h4>Key Findings &amp; Scope</h4>
+                <ul>
+                  <li><strong>Post-2019 growth:</strong> Total nominal sales grew <strong>41.8%</strong> (<strong>5.4% CAGR</strong>); nonstore surged <strong>+103.5%</strong> (+5.0 pp share) while electronics (<strong>+1.8%</strong>) and furniture (<strong>+7.3%</strong>) lagged.</li>
+                  <li><strong>Shock dynamics:</strong> 2020 dropped <strong>-22.1%</strong> and recovered in <strong>6 months</strong> vs. <strong>-13.0%</strong> and <strong>41 months</strong> in 2008.</li>
+                  <li><strong>Seasonality &amp; caveats:</strong> December index hits <strong>1.56x</strong> in clothing vs. <strong>0.93x</strong> in building materials; values are nominal USD with preliminary Sep 2026 data.</li>
+                </ul>
+              </div>
             </div>
           </div>
         </article>
 
-        <!-- Case 3: Online Retail Cleaning -->
-        <article class="case-item">
-          <div class="case-header">
+        <!-- Project 3: Online Retail Cleaning -->
+        <article class="project-card" style="margin-bottom:0;">
+          <div class="project-top">
             <div>
-              <div class="case-type">Data Quality &amp; Audit Pipeline · Python (pandas, openpyxl) &amp; Excel</div>
+              <div class="tag-row">
+                <span class="tool-tag">Python</span>
+                <span class="tool-tag">openpyxl</span>
+                <span class="tool-tag">Excel Audit</span>
+                <span class="tool-tag">Data Quality</span>
+              </div>
               <h3>UK Online Retail: Transaction Audit &amp; Penny-Exact Reconciliation</h3>
             </div>
-            <a class="btn btn-secondary btn-sm" href="https://github.com/chidumebiodoh123-cloud/online-retail-data-cleaning" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+            <a class="btn btn-outline btn-sm" href="https://github.com/chidumebiodoh123-cloud/online-retail-data-cleaning" target="_blank" rel="noopener noreferrer">View GitHub Repo ↗</a>
           </div>
 
-          <div class="case-body">
-            <div>
-              <div class="case-summary-block">
-                <h4>Audit Objective</h4>
-                <p>Profile a 541,909-row UCI retail transaction workbook, design reversible cleaning rules that preserve raw lineage (<code>RawRowID</code>), and prove row counts and GBP totals reconcile to the penny.</p>
+          <div class="split-card">
+            <div style="display:grid; gap:0.9rem;">
+              <div class="project-box">
+                <h4>Audit Scope &amp; Discoveries</h4>
+                <p>Audited all <strong>541,909</strong> UCI retail invoice lines unmodified via <code>RawRowID</code>. Despite source documentation claiming zero nulls, profiling uncovered <strong>135,080 missing CustomerIDs (24.9%)</strong>, <strong>1,454 missing descriptions</strong>, <strong>5,268 exact duplicate rows (GBP 21,740.98)</strong>, <strong>1,336 stock write-offs</strong>, and <strong>2,903 fee/postage lines</strong>.</p>
               </div>
-              <div class="case-summary-block">
-                <h4>Issues Uncovered &amp; Resolved</h4>
-                <p>Despite documentation claiming zero missing values, profiling uncovered <strong>135,080 missing CustomerIDs (24.9%)</strong>, <strong>1,454 missing descriptions</strong>, <strong>5,268 exact duplicate rows (GBP 21,740.98)</strong>, <strong>1,336 internal stock write-offs</strong>, and <strong>2,903 fee/postage lines</strong> mixed into merchandise sales.</p>
+              <div class="project-box">
+                <h4>Reversible Cleaning &amp; Controls</h4>
+                <ul>
+                  <li>Exported only exact 8-column duplicates to <code>removed_duplicates.csv</code>; tagged cancellations, extreme quantities (<code>|Qty| &gt;= 5,000</code>), and non-merchandise <code>LineType</code> rows without silent deletion.</li>
+                  <li>Documented <strong>22 transformation rules</strong> (<code>CL-01</code> to <code>CL-22</code>), passed <strong>12/12 automated checks</strong>, and output <code>Online_Retail_Cleaning_Report.xlsx</code> with live reconciliation formulas.</li>
+                </ul>
               </div>
-              <ul class="case-bullets">
-                <li><strong>Reversible lineage:</strong> Removed only exact 8-column duplicates into <code>removed_duplicates.csv</code>; flagged cancellations, extreme quantities (<code>|Qty| &gt;= 5,000</code>), and non-merchandise <code>LineType</code> categories without silent deletion.</li>
-                <li><strong>Automated verification:</strong> Logged <strong>22 transformation rules</strong> (<code>CL-01</code> to <code>CL-22</code>), passed <strong>12/12 automated checks</strong>, and generated a multi-tab Excel reconciliation report (<code>Online_Retail_Cleaning_Report.xlsx</code>).</li>
-              </ul>
             </div>
 
-            <div class="audit-card">
-              <h4>Reconciliation Summary (Raw vs. Clean vs. Removed)</h4>
+            <div class="audit-wrap">
+              <h4>Raw-to-Clean Financial Reconciliation</h4>
               <table class="audit-table">
                 <thead>
                   <tr>
@@ -323,7 +315,7 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <td>Invoice lines</td>
+                    <td>Invoice rows</td>
                     <td class="num">541,909</td>
                     <td class="num">536,641</td>
                     <td class="num">5,268</td>
@@ -351,199 +343,202 @@
                     <td class="num" colspan="3">GBP 9,771,318.16 (4.6% cancellations)</td>
                   </tr>
                   <tr>
-                    <td>QA Validation</td>
-                    <td class="num" colspan="3">12 / 12 Automated Checks PASS</td>
+                    <td>Validation Checks</td>
+                    <td class="num" colspan="3">12 / 12 Automated Assertions PASS</td>
                   </tr>
                 </tbody>
               </table>
             </div>
           </div>
         </article>
-      </div>
-    </section>
+      </section>
 
-    <!-- Analytical Approach + Code -->
-    <section class="section section-surface" id="approach">
-      <div class="container">
-        <div class="kicker">How I Work</div>
-        <h2 class="section-title">Audited data hygiene before every chart or KPI</h2>
-        <p class="section-lead">Every dataset gets profiled untouched, cleaned with logged assumptions, and reconciled across tools before recommendations are written.</p>
-
-        <div class="approach-grid">
-          <ol class="step-list">
-            <li>
-              <span class="step-index">01</span>
-              <div>
-                <strong>Profile Unmodified</strong>
-                <span>Inspect data types, grain, missingness, duplicates, and encoding on read-only raw files while preserving <code>RawRowID</code> lineage.</span>
-              </div>
-            </li>
-            <li>
-              <span class="step-index">02</span>
-              <div>
-                <strong>Clean &amp; Classify</strong>
-                <span>Separate true duplicates from valid repeats and tag non-revenue, adjustment, or fee rows rather than silently deleting records.</span>
-              </div>
-            </li>
-            <li>
-              <span class="step-index">03</span>
-              <div>
-                <strong>Model &amp; Join Safely</strong>
-                <span>Design star schemas in SQL/Power BI and aggregate many-to-one tables (like payments vs. items) before joining so metrics never inflate.</span>
-              </div>
-            </li>
-            <li>
-              <span class="step-index">04</span>
-              <div>
-                <strong>Reconcile Across Tools</strong>
-                <span>Verify identical KPI totals across Python, SQLite, Excel formulas, and Power BI DAX with automated assertions.</span>
-              </div>
-            </li>
-            <li>
-              <span class="step-index">05</span>
-              <div>
-                <strong>Visualise &amp; Recommend</strong>
-                <span>Deliver executive dashboards and honest limitations—separating observed associations from causal claims.</span>
-              </div>
-            </li>
-          </ol>
-
-          <div class="code-panel">
-            <div class="code-tabs" role="tablist" aria-label="Representative workflow snippets">
-              <button class="tab-btn active" type="button" data-code="sql">SQL (SQLite)</button>
-              <button class="tab-btn" type="button" data-code="python">Python (pandas)</button>
-              <button class="tab-btn" type="button" data-code="dax">DAX (Power BI)</button>
-              <button class="tab-btn" type="button" data-code="excel">Excel</button>
-            </div>
-            <pre class="code-block" id="codeDisplay"></pre>
-            <div class="code-foot">Excerpts drawn directly from the Olist, US Census Retail, and Online Retail repositories.</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills, Experience & Education -->
-    <section class="section" id="credentials">
-      <div class="container">
-        <div class="kicker">Capabilities &amp; Background</div>
-        <h2 class="section-title">Skills, experience &amp; education</h2>
-        <p class="section-lead">Analytical tooling backed by 3+ years of remote KPI reporting, executive operations, and scientific training.</p>
-
-        <div class="credentials-grid">
-          <div class="cred-col">
-            <h3>Analysis &amp; BI</h3>
-            <ul>
-              <li><strong>SQL (SQLite):</strong> Star-schema DDL, CTEs, window functions, data integrity assertions</li>
-              <li><strong>Power BI:</strong> Semantic modeling, DAX measures, Power Query (M), multi-page executive reports</li>
-              <li><strong>Microsoft Excel:</strong> Audit workbooks, <code>SUMIFS</code>/<code>COUNTIFS</code> reconciliation, pivot tables, Google Workspace</li>
-            </ul>
-          </div>
-
-          <div class="cred-col">
-            <h3>Python &amp; Operations</h3>
-            <ul>
-              <li><strong>Python:</strong> <code>pandas</code>, <code>numpy</code>, <code>matplotlib</code>, <code>seaborn</code>, <code>openpyxl</code> ETL &amp; EDA pipelines</li>
-              <li><strong>Yoyastribe (2022–2023):</strong> Remote Social Media Manager — tracked campaign KPIs &amp; monthly performance reports</li>
-              <li><strong>Herbworldplus (2024–2025) &amp; Graceland (2023–2025):</strong> Remote Virtual Assistant (98%+ documentation accuracy) &amp; Teacher</li>
-            </ul>
-          </div>
-
-          <div class="cred-col">
-            <h3>Education &amp; Credentials</h3>
-            <ul>
-              <li><strong>Doctor of Pharmacy (D.Pharm)</strong> — University of Nigeria, Nsukka (2021–2027)</li>
-              <li><strong>HarvardX (2022):</strong> 1962USRx Prescription Drug Regulation, Cost, and Access</li>
-              <li><strong>UC San Diego (2020):</strong> CSE167x Computer Graphics</li>
-              <li><strong>ISPOR Health Week 1000 (2024)</strong> &amp; Rotaract UNN Service Certificates (2026)</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section section-surface" id="contact">
-      <div class="container contact-grid">
-        <div>
-          <div class="kicker">Contact</div>
-          <h2 class="section-title">Let's work together</h2>
-          <p style="color: var(--ink-muted); margin: 0;">
-            Open to entry-level Data Analyst, Business Analyst, or Operations Analytics roles (remote or on-site). Based in Enugu, Nigeria.
-          </p>
-
-          <div class="contact-rows">
-            <div class="contact-row">
-              <div>
-                <span>Email</span>
-                <strong>chidumebiodoh123@gmail.com</strong>
-              </div>
-              <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="chidumebiodoh123@gmail.com">Copy</button>
-            </div>
-            <div class="contact-row">
-              <div>
-                <span>Phone</span>
-                <strong>+2349078493605</strong>
-              </div>
-              <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="+2349078493605">Copy</button>
-            </div>
-            <div class="contact-row">
-              <div>
-                <span>LinkedIn</span>
-                <strong>linkedin.com/in/chidumebi-odoh-0679a1418</strong>
-              </div>
-              <a class="btn btn-secondary btn-sm" href="https://www.linkedin.com/in/chidumebi-odoh-0679a1418" target="_blank" rel="noopener noreferrer">Open ↗</a>
-            </div>
-            <div class="contact-row">
-              <div>
-                <span>GitHub</span>
-                <strong>github.com/chidumebiodoh123-cloud</strong>
-              </div>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/chidumebiodoh123-cloud" target="_blank" rel="noopener noreferrer">Open ↗</a>
-            </div>
-            <div class="contact-row">
-              <div>
-                <span>Resume</span>
-                <strong>One-Page ATS CV (PDF)</strong>
-              </div>
-              <a class="btn btn-secondary btn-sm" href="Chidumebi_Destiny_Odoh_CV.pdf" download>Download</a>
-            </div>
+      <!-- Analytical Pipeline + Code Terminal -->
+      <section class="section-block" id="approach">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">03 / Workflow &amp; Code</div>
+            <h2 class="section-title">How Every Dataset Moves from Raw to Reconciled</h2>
           </div>
         </div>
 
-        <form class="contact-form" id="contactForm">
-          <h3 style="margin: 0; font-family: var(--font-serif); font-weight: 500; font-size: 1.4rem;">Send a message</h3>
-          <div class="field">
-            <label for="senderName">Your Name</label>
-            <input id="senderName" name="name" type="text" placeholder="Hiring Manager / Recruiter" required>
+        <div class="pipeline-steps">
+          <div class="pipe-step">
+            <span class="pipe-num">01</span>
+            <strong>Profile Read-Only</strong>
+            <span>Check grain, mixed types, nulls, and encoding while tagging <code>RawRowID</code>.</span>
           </div>
-          <div class="field">
-            <label for="senderEmail">Your Email</label>
-            <input id="senderEmail" name="email" type="email" placeholder="you@company.com" required>
+          <div class="pipe-step">
+            <span class="pipe-num">02</span>
+            <strong>Clean &amp; Flag</strong>
+            <span>Separate exact duplicates and classify non-merchandise or invalid rows explicitly.</span>
           </div>
-          <div class="field">
-            <label for="senderMessage">Message</label>
-            <textarea id="senderMessage" name="message" rows="4" placeholder="Role details, project scope, or dataset question..." required></textarea>
+          <div class="pipe-step">
+            <span class="pipe-num">03</span>
+            <strong>Model Grain Safely</strong>
+            <span>Build star schemas and aggregate payments/items separately to prevent join inflation.</span>
           </div>
-          <button class="btn btn-primary" type="submit">Compose Email</button>
-          <div class="form-status" id="formStatus" role="status"></div>
-        </form>
-      </div>
-    </section>
-  </main>
+          <div class="pipe-step">
+            <span class="pipe-num">04</span>
+            <strong>Cross-Reconcile</strong>
+            <span>Match headline KPIs identically across Python, SQLite, Excel, and Power BI DAX.</span>
+          </div>
+          <div class="pipe-step">
+            <span class="pipe-num">05</span>
+            <strong>Present &amp; Scope</strong>
+            <span>Report clear business actions alongside honest data limitations.</span>
+          </div>
+        </div>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>© 2026 Chidumebi Destiny Odoh</div>
-      <div>Enugu, Nigeria · <a href="cv.html" style="text-decoration: underline;">Printable CV</a></div>
-    </div>
-  </footer>
+        <div class="terminal-card">
+          <div class="terminal-top">
+            <div class="terminal-tabs" role="tablist" aria-label="Project code samples">
+              <button class="tab-btn active" type="button" data-code="sql">03_kpi_queries.sql</button>
+              <button class="tab-btn" type="button" data-code="python">clean_online_retail.py</button>
+              <button class="tab-btn" type="button" data-code="dax">Measures.dax</button>
+              <button class="tab-btn" type="button" data-code="excel">Reconciliation.xlsx</button>
+            </div>
+            <span class="terminal-note">Live excerpts from project repositories</span>
+          </div>
+          <pre class="code-block" id="codeDisplay"></pre>
+        </div>
+      </section>
+
+      <!-- Background & Skills Bento -->
+      <section class="section-block" id="credentials">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">04 / Background &amp; Capabilities</div>
+            <h2 class="section-title">Skills, Experience &amp; Education</h2>
+          </div>
+        </div>
+
+        <div class="bento-2x2">
+          <div class="bento-card">
+            <h3>Technical Stack</h3>
+            <div class="pill-list">
+              <span class="skill-pill">SQL (SQLite, CTEs, Window Functions)</span>
+              <span class="skill-pill">Power BI (DAX, Power Query, Star Schema)</span>
+              <span class="skill-pill">Python (pandas, NumPy, openpyxl)</span>
+              <span class="skill-pill">matplotlib &amp; seaborn</span>
+              <span class="skill-pill">Microsoft Excel (Reconciliation &amp; Pivots)</span>
+              <span class="skill-pill">Google Workspace</span>
+              <span class="skill-pill">Data Quality Auditing</span>
+              <span class="skill-pill">KPI Reporting</span>
+            </div>
+          </div>
+
+          <div class="bento-card">
+            <h3>Professional Experience</h3>
+            <ul>
+              <li><strong>Virtual Assistant · Herbworldplus</strong> (Remote, 2024–2025) — Executive reports, research briefs, cloud records at 98%+ accuracy.</li>
+              <li><strong>High School Teacher · Graceland Secondary</strong> (2023–2025) — Structured assessment, exam analytics, and parent/admin reporting.</li>
+              <li><strong>Social Media Manager · Yoyastribe</strong> (Remote, 2022–2023) — Tracked campaign KPIs and compiled monthly performance reports.</li>
+            </ul>
+          </div>
+
+          <div class="bento-card">
+            <h3>Education</h3>
+            <ul>
+              <li><strong>Doctor of Pharmacy (D.Pharm)</strong> — University of Nigeria, Nsukka (UNN), 2021–2027 (Expected).</li>
+              <li>Quantitative training in experimental design, pharmacological data evaluation, and scientific documentation.</li>
+              <li><strong>Languages:</strong> English (Fluent).</li>
+            </ul>
+          </div>
+
+          <div class="bento-card">
+            <h3>Selected Certifications</h3>
+            <ul>
+              <li><strong>HarvardX (2022):</strong> 1962USRx — Prescription Drug Regulation, Cost, and Access.</li>
+              <li><strong>UC San Diego (2020):</strong> CSE167x — Computer Graphics.</li>
+              <li><strong>ISPOR Health Week 1000 (2024)</strong> &amp; Rotaract Club of UNN Service Certificates (2026).</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Panel -->
+      <section class="section-block" id="contact">
+        <div class="contact-panel">
+          <div>
+            <div class="eyebrow">05 / Contact</div>
+            <h2 class="section-title">Let's work together</h2>
+            <p style="color:#b8ceca; font-size:0.93rem; margin:0.5rem 0 0;">
+              Available for entry-level Data Analyst, Business Analyst, or Operations Analytics roles (remote or on-site).
+            </p>
+
+            <div class="contact-rows">
+              <div class="contact-row">
+                <div>
+                  <span>Email</span>
+                  <strong>chidumebiodoh123@gmail.com</strong>
+                </div>
+                <button class="btn btn-dark-outline btn-sm copy-btn" type="button" data-copy="chidumebiodoh123@gmail.com">Copy</button>
+              </div>
+              <div class="contact-row">
+                <div>
+                  <span>Phone</span>
+                  <strong>+2349078493605</strong>
+                </div>
+                <button class="btn btn-dark-outline btn-sm copy-btn" type="button" data-copy="+2349078493605">Copy</button>
+              </div>
+              <div class="contact-row">
+                <div>
+                  <span>LinkedIn</span>
+                  <strong>linkedin.com/in/chidumebi-odoh-0679a1418</strong>
+                </div>
+                <a class="btn btn-dark-outline btn-sm" href="https://www.linkedin.com/in/chidumebi-odoh-0679a1418" target="_blank" rel="noopener noreferrer">Open ↗</a>
+              </div>
+              <div class="contact-row">
+                <div>
+                  <span>GitHub</span>
+                  <strong>github.com/chidumebiodoh123-cloud</strong>
+                </div>
+                <a class="btn btn-dark-outline btn-sm" href="https://github.com/chidumebiodoh123-cloud" target="_blank" rel="noopener noreferrer">Open ↗</a>
+              </div>
+              <div class="contact-row" style="border-bottom:none;">
+                <div>
+                  <span>Resume</span>
+                  <strong>One-Page ATS CV (PDF)</strong>
+                </div>
+                <a class="btn btn-bright btn-sm" href="Chidumebi_Destiny_Odoh_CV.pdf" download>Download</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <h3>Send a message</h3>
+            <div class="field">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="name" type="text" placeholder="Hiring Manager / Recruiter" required>
+            </div>
+            <div class="field">
+              <label for="senderEmail">Your Email</label>
+              <input id="senderEmail" name="email" type="email" placeholder="you@company.com" required>
+            </div>
+            <div class="field">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Role details, project scope, or dataset question..." required></textarea>
+            </div>
+            <button class="btn btn-bright" type="submit">Compose Email</button>
+            <div class="form-status" id="formStatus" role="status"></div>
+          </form>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div>© 2026 Chidumebi Destiny Odoh · Enugu, Nigeria</div>
+        <div><a href="cv.html" style="text-decoration:underline;">Printable One-Page CV</a></div>
+      </footer>
+    </main>
+  </div>
 
   <!-- Lightbox Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
     <div class="lightbox-inner">
       <div class="lightbox-top">
         <strong id="lightboxTitle"></strong>
-        <button class="btn btn-secondary btn-sm" id="lightboxClose" type="button">Close</button>
+        <button class="btn btn-outline btn-sm" id="lightboxClose" type="button">Close</button>
       </div>
       <img id="lightboxImg" src="" alt="">
       <p class="lightbox-desc" id="lightboxDesc"></p>
