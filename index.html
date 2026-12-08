@@ -102,45 +102,43 @@
           </aside>
         </div>
 
-        <!-- 3 KPI Tiles -->
-        <div class="kpi-strip">
-          <div class="kpi-tile">
-            <strong>98,199</strong>
-            <span>Olist revenue orders modelled across 8 SQLite tables (R$13.49M)</span>
+        <!-- Dataset Scale Ledger (clean hairline layout, no card boxes) -->
+        <div class="scale-ledger" aria-label="Portfolio dataset scope">
+          <div class="ledger-item">
+            <span class="ledger-label">Olist Marketplace</span>
+            <strong class="ledger-val">98,199 orders</strong>
+            <span class="ledger-note">R$13.49M across 8 SQLite tables</span>
           </div>
-          <div class="kpi-tile">
-            <strong>541,909</strong>
-            <span>UK retail invoice lines audited with penny-exact Excel reconciliation</span>
+          <div class="ledger-item">
+            <span class="ledger-label">UK Online Retail</span>
+            <strong class="ledger-val">541,909 lines</strong>
+            <span class="ledger-note">GBP 9.73M penny-reconciled in Excel</span>
           </div>
-          <div class="kpi-tile">
-            <strong>35 Years</strong>
-            <span>US Census monthly retail series tidied &amp; verified (2,094 annual totals)</span>
+          <div class="ledger-item">
+            <span class="ledger-label">US Census MRTS</span>
+            <strong class="ledger-val">35-year series</strong>
+            <span class="ledger-note">2,094 annual totals QA-matched</span>
           </div>
         </div>
 
-        <!-- 4-Card Flagship Insight Strip -->
-        <div class="insight-band">
-          <div class="insight-band-head">
-            <h2>Flagship Finding · Olist Delivery vs. Customer Ratings</h2>
-            <span style="font-size:0.82rem; color:var(--ink-subtle);">Reconciled across SQLite, Excel &amp; Power BI DAX</span>
+        <!-- Editorial Data Chart: Delivery Lateness vs. Customer Reviews -->
+        <div class="chart-feature">
+          <div class="chart-feature-head">
+            <div>
+              <div class="chart-kicker">Olist SQL + Power BI Finding · 95,637 Scored Deliveries</div>
+              <h2>Late deliveries make up 6.7% of orders—but drive 32.5% of 1–2 star reviews.</h2>
+            </div>
+            <div class="chart-toggle" role="tablist" aria-label="Select chart metric">
+              <button class="chart-tab active" type="button" data-chart="pct_low">1–2 Star Share (%)</button>
+              <button class="chart-tab" type="button" data-chart="avg_score">Avg Review Score</button>
+            </div>
           </div>
-          <div class="insight-grid">
-            <div class="insight-stat">
-              <strong>R$13.49M</strong>
-              <span>Item revenue across 98,199 orders (R$137.42 AOV)</span>
-            </div>
-            <div class="insight-stat alert">
-              <strong>4.29 → 1.70</strong>
-              <span>Avg review score drop (on-time vs. &gt;7 days late)</span>
-            </div>
-            <div class="insight-stat">
-              <strong>32.5%</strong>
-              <span>Share of 1–2 star reviews from the 6.7% late orders</span>
-            </div>
-            <div class="insight-stat">
-              <strong>67.5%</strong>
-              <span>Revenue share held by top 10% sellers (3.04% repeat buyers)</span>
-            </div>
+
+          <div class="bar-chart" id="olistDeliveryChart" aria-live="polite"></div>
+
+          <div class="chart-footnote">
+            <span>Source: <code>sql/03_kpi_queries.sql</code> (<code>review_by_delivery_bucket.csv</code>) · Reconciled in SQLite, Excel &amp; Power BI DAX.</span>
+            <span>Top 10% sellers (306): <strong>67.5%</strong> of revenue · Repeat buyers: <strong>3.04%</strong></span>
           </div>
         </div>
       </section>

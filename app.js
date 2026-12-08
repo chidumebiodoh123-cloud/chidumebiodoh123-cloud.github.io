@@ -107,6 +107,47 @@ DIVIDE (
   });
   renderCode("sql");
 
+  // Editorial Olist Delivery vs. Review Bar Chart
+  const chartContainer = document.getElementById("olistDeliveryChart");
+  const chartTabs = document.querySelectorAll("[data-chart]");
+  const deliveryData = [
+    { label: "On time or early", orders: "89,258 orders (93.3%)", pct_low: 9.26, avg_score: 4.291, tone: "good" },
+    { label: "Late 1–7 days", orders: "3,598 orders (3.8%)", pct_low: 49.39, avg_score: 2.714, tone: "warn" },
+    { label: "Late > 7 days", orders: "2,781 orders (2.9%)", pct_low: 79.29, avg_score: 1.696, tone: "bad" },
+  ];
+
+  function renderDeliveryChart(mode) {
+    if (!chartContainer) return;
+    chartContainer.innerHTML = deliveryData
+      .map((row) => {
+        const isPct = mode === "pct_low";
+        const width = isPct ? row.pct_low : (row.avg_score / 5) * 100;
+        const displayVal = isPct ? `${row.pct_low.toFixed(1)}%` : `${row.avg_score.toFixed(2)} / 5`;
+        return `
+          <div class="bar-row">
+            <div class="bar-label">
+              <strong>${row.label}</strong>
+              <span>${row.orders}</span>
+            </div>
+            <div class="bar-track" role="img" aria-label="${row.label}: ${displayVal}">
+              <div class="bar-fill ${row.tone}" style="width: ${width.toFixed(1)}%"></div>
+            </div>
+            <div class="bar-num">${displayVal}</div>
+          </div>
+        `;
+      })
+      .join("");
+
+    chartTabs.forEach((tab) => {
+      tab.classList.toggle("active", tab.dataset.chart === mode);
+    });
+  }
+
+  chartTabs.forEach((tab) => {
+    tab.addEventListener("click", () => renderDeliveryChart(tab.dataset.chart));
+  });
+  renderDeliveryChart("pct_low");
+
   // Copy contact buttons
   document.querySelectorAll(".copy-btn").forEach((btn) => {
     btn.addEventListener("click", async () => {
