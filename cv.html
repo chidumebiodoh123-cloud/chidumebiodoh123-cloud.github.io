@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV — Chidumebi Destiny Odoh</title>
+  <link rel="icon" type="image/jpeg" href="assets/chidumebi-portrait.jpg">
   <style>
     @page {
       size: A4;
@@ -158,6 +159,61 @@
 
     .skills-list li {
       margin-bottom: 2px;
+    }
+
+    @media screen and (max-width: 820px) {
+      html,
+      body {
+        overflow-x: clip;
+      }
+
+      body {
+        font-size: 9.8pt;
+      }
+
+      .toolbar {
+        margin: 10px 10px 0;
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .toolbar-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .toolbar a,
+      .toolbar button {
+        flex: 1 1 140px;
+        text-align: center;
+      }
+
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 10px 10px 24px;
+        padding: 18px 14px;
+      }
+
+      .contact-line,
+      .item-sub,
+      .item-sub a,
+      li,
+      p {
+        overflow-wrap: anywhere;
+      }
+
+      .item-meta {
+        white-space: normal;
+      }
+    }
+
+    @media screen and (max-width: 520px) {
+      .item-head {
+        flex-direction: column;
+        gap: 1px;
+      }
     }
 
     @media print {

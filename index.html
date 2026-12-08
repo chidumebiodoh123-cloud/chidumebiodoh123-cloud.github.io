@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chidumebi Destiny Odoh — Data &amp; Business Analyst</title>
   <meta name="description" content="Portfolio of Chidumebi Destiny Odoh — Data & Business Analyst using SQL, Python, Power BI, and Excel across e-commerce, retail time-series, and data quality audits.">
+  <link rel="icon" type="image/jpeg" href="assets/chidumebi-portrait.jpg">
+  <link rel="apple-touch-icon" href="assets/chidumebi-portrait.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -13,23 +15,27 @@
 <body>
   <!-- Mobile Top Navigation -->
   <header class="mobile-bar">
-    <div style="display:flex; align-items:center; gap:0.65rem;">
-      <div class="rail-monogram" style="width:34px; height:34px; font-size:0.86rem;" aria-hidden="true">CO</div>
-      <div>
-        <div style="font-family:var(--font-display); font-weight:600; font-size:0.94rem;">Chidumebi Destiny Odoh</div>
-        <div style="font-size:0.72rem; color:#99b8b1;">Data &amp; Business Analyst</div>
+    <a href="#overview" class="mobile-brand">
+      <div class="rail-avatar" style="width:38px; height:38px;">
+        <img src="assets/chidumebi-portrait.jpg" alt="Chidumebi Destiny Odoh">
       </div>
-    </div>
+      <div class="mobile-brand-text">
+        <div class="mobile-brand-name">Chidumebi Destiny Odoh</div>
+        <div class="mobile-brand-role">Data &amp; Business Analyst</div>
+      </div>
+    </a>
     <button class="mobile-menu-btn" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
   </header>
   <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
-    <a href="#overview">Overview</a>
-    <a href="#work">Case Studies</a>
-    <a href="#approach">Pipeline &amp; Code</a>
-    <a href="#credentials">Background &amp; Skills</a>
-    <a href="#contact">Contact</a>
-    <a href="cv.html">One-Page CV</a>
-    <a href="Chidumebi_Destiny_Odoh_CV.pdf" download>Download CV (PDF)</a>
+    <a href="#overview">01 · Overview</a>
+    <a href="#work">02 · Case Studies</a>
+    <a href="#approach">03 · Pipeline &amp; Code</a>
+    <a href="#credentials">04 · Background &amp; Skills</a>
+    <a href="#contact">05 · Contact</a>
+    <div class="mobile-drawer-cta">
+      <a class="btn btn-bright btn-sm" href="cv.html">View CV</a>
+      <a class="btn btn-dark-outline btn-sm" href="Chidumebi_Destiny_Odoh_CV.pdf" download>Download PDF</a>
+    </div>
   </nav>
 
   <div class="app-shell">
@@ -37,7 +43,9 @@
     <aside class="side-rail" aria-label="Portfolio navigation and actions">
       <div>
         <div class="rail-brand">
-          <div class="rail-monogram" aria-hidden="true">CO</div>
+          <div class="rail-avatar">
+            <img src="assets/chidumebi-portrait.jpg" alt="Chidumebi Destiny Odoh">
+          </div>
           <div>
             <div class="rail-name">Chidumebi D. Odoh</div>
             <span class="rail-role">Data &amp; Business Analyst</span>
@@ -70,16 +78,28 @@
       <!-- Hero Obsidian Banner -->
       <section id="overview">
         <div class="hero-banner">
-          <div class="eyebrow">SQL · Python · Power BI · Excel</div>
-          <h1>Audited data pipelines &amp; KPI reporting you can verify.</h1>
-          <p>
-            I'm <strong>Chidumebi Destiny Odoh</strong>, a Data &amp; Business Analyst and Doctor of Pharmacy (D.Pharm) student at the University of Nigeria, Nsukka. I build star-schema databases, run automated data quality checks, and reconcile numbers identically across SQL, Python, Excel, and Power BI.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-bright" href="#work">Explore Case Studies</a>
-            <a class="btn btn-dark-outline" href="#approach">Inspect SQL &amp; Python</a>
-            <a class="btn btn-dark-outline" href="#contact">Contact Me</a>
+          <div>
+            <div class="eyebrow">SQL · Python · Power BI · Excel</div>
+            <h1>Audited data pipelines &amp; KPI reporting you can verify.</h1>
+            <p>
+              I'm <strong>Chidumebi Destiny Odoh</strong>, a Data &amp; Business Analyst and Doctor of Pharmacy (D.Pharm) student at the University of Nigeria, Nsukka. I build star-schema databases, run automated data quality checks, and reconcile numbers identically across SQL, Python, Excel, and Power BI.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-bright" href="#work">Explore Case Studies</a>
+              <a class="btn btn-dark-outline" href="#approach">Inspect SQL &amp; Python</a>
+              <a class="btn btn-dark-outline" href="cv.html">One-Page CV</a>
+            </div>
           </div>
+
+          <aside class="hero-portrait-card" aria-label="Portrait of Chidumebi Destiny Odoh">
+            <div class="hero-portrait-frame">
+              <img src="assets/chidumebi-portrait.jpg" alt="Portrait of Chidumebi Destiny Odoh">
+            </div>
+            <div class="hero-portrait-meta">
+              <strong>Chidumebi D. Odoh</strong>
+              <span>Enugu, NG</span>
+            </div>
+          </aside>
         </div>
 
         <!-- 3 KPI Tiles -->
@@ -200,7 +220,7 @@
           </div>
         </article>
 
-        <!-- Project 2: US Census Retail EDA (Chart-First Split Card) -->
+        <!-- Project 2: US Census Retail EDA -->
         <article class="project-card">
           <div class="project-top">
             <div>
@@ -304,50 +324,52 @@
 
             <div class="audit-wrap">
               <h4>Raw-to-Clean Financial Reconciliation</h4>
-              <table class="audit-table">
-                <thead>
-                  <tr>
-                    <th>Metric</th>
-                    <th class="num">Raw</th>
-                    <th class="num">Clean</th>
-                    <th class="num">Removed</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Invoice rows</td>
-                    <td class="num">541,909</td>
-                    <td class="num">536,641</td>
-                    <td class="num">5,268</td>
-                  </tr>
-                  <tr>
-                    <td>Total Value (GBP)</td>
-                    <td class="num">9,747,747.93</td>
-                    <td class="num">9,726,006.95</td>
-                    <td class="num">21,740.98</td>
-                  </tr>
-                  <tr>
-                    <td>Distinct Invoices</td>
-                    <td class="num">25,900</td>
-                    <td class="num">25,900</td>
-                    <td class="num">0</td>
-                  </tr>
-                  <tr>
-                    <td>Distinct Customers</td>
-                    <td class="num">4,372</td>
-                    <td class="num">4,372</td>
-                    <td class="num">0</td>
-                  </tr>
-                  <tr>
-                    <td>Net Product Sales</td>
-                    <td class="num" colspan="3">GBP 9,771,318.16 (4.6% cancellations)</td>
-                  </tr>
-                  <tr>
-                    <td>Validation Checks</td>
-                    <td class="num" colspan="3">12 / 12 Automated Assertions PASS</td>
-                  </tr>
-                </tbody>
-              </table>
+              <div class="table-scroll">
+                <table class="audit-table">
+                  <thead>
+                    <tr>
+                      <th>Metric</th>
+                      <th class="num">Raw</th>
+                      <th class="num">Clean</th>
+                      <th class="num">Removed</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Invoice rows</td>
+                      <td class="num">541,909</td>
+                      <td class="num">536,641</td>
+                      <td class="num">5,268</td>
+                    </tr>
+                    <tr>
+                      <td>Total Value (GBP)</td>
+                      <td class="num">9,747,747.93</td>
+                      <td class="num">9,726,006.95</td>
+                      <td class="num">21,740.98</td>
+                    </tr>
+                    <tr>
+                      <td>Distinct Invoices</td>
+                      <td class="num">25,900</td>
+                      <td class="num">25,900</td>
+                      <td class="num">0</td>
+                    </tr>
+                    <tr>
+                      <td>Distinct Customers</td>
+                      <td class="num">4,372</td>
+                      <td class="num">4,372</td>
+                      <td class="num">0</td>
+                    </tr>
+                    <tr>
+                      <td>Net Product Sales</td>
+                      <td class="num" colspan="3">GBP 9,771,318.16 (4.6% cancellations)</td>
+                    </tr>
+                    <tr>
+                      <td>Validation Checks</td>
+                      <td class="num" colspan="3">12 / 12 Automated Assertions PASS</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
           </div>
         </article>
