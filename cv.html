@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Chidumebi Destiny Odoh</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 10mm 13mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      color: #111827;
+      background: #eef2f3;
+      line-height: 1.35;
+      font-size: 9.4pt;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 14px auto 0;
+      padding: 10px 14px;
+      background: #1b365d;
+      color: #fff;
+      border-radius: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      background: #fff;
+      color: #1b365d;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 12.5px;
+      cursor: pointer;
+      text-decoration: none;
+      font-family: inherit;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 14px auto 28px;
+      background: #ffffff;
+      padding: 10mm 13mm;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    header {
+      border-bottom: 2px solid #1b365d;
+      padding-bottom: 6px;
+      margin-bottom: 9px;
+    }
+
+    h1 {
+      margin: 0 0 2px;
+      font-size: 18.5pt;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+    }
+
+    .subtitle {
+      font-size: 10pt;
+      font-weight: 600;
+      color: #1b365d;
+      margin-bottom: 4px;
+    }
+
+    .contact-line {
+      font-size: 8.8pt;
+      color: #374151;
+    }
+
+    .contact-line a {
+      color: #1b365d;
+      text-decoration: none;
+    }
+
+    section {
+      margin-bottom: 8.5px;
+    }
+
+    h2 {
+      margin: 0 0 4.5px;
+      font-size: 9.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #1b365d;
+      border-bottom: 1px solid #d1d5db;
+      padding-bottom: 1.5px;
+    }
+
+    p {
+      margin: 0 0 4px;
+    }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 1.5px;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 9.5pt;
+      color: #111827;
+    }
+
+    .item-meta {
+      font-size: 8.6pt;
+      color: #4b5563;
+      white-space: nowrap;
+    }
+
+    .item-sub {
+      font-size: 8.7pt;
+      color: #374151;
+      margin-bottom: 2.5px;
+    }
+
+    .item-sub a {
+      color: #1b365d;
+      text-decoration: none;
+    }
+
+    ul {
+      margin: 0 0 5.5px;
+      padding-left: 15px;
+    }
+
+    li {
+      margin-bottom: 2px;
+    }
+
+    .skills-list li {
+      margin-bottom: 2px;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>One-Page ATS CV · Chidumebi Destiny Odoh</span>
+    <div class="toolbar-actions">
+      <a href="index.html">← Back to Portfolio</a>
+      <button type="button" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Chidumebi Destiny Odoh</h1>
+      <div class="subtitle">Data &amp; Business Analyst | Pharmacy (D.Pharm) Candidate</div>
+      <div class="contact-line">
+        Enugu, Nigeria · +234 907 849 3605 ·
+        <a href="mailto:chidumebiodoh123@gmail.com">chidumebiodoh123@gmail.com</a> ·
+        <a href="https://www.linkedin.com/in/chidumebi-odoh-0679a1418">linkedin.com/in/chidumebi-odoh-0679a1418</a> ·
+        <a href="https://github.com/chidumebiodoh123-cloud">github.com/chidumebiodoh123-cloud</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Detail-oriented Data &amp; Business Analyst and Doctor of Pharmacy (D.Pharm) candidate at the University of Nigeria, Nsukka (UNN) combining <strong>SQL, Python (pandas, matplotlib, openpyxl), Power BI (DAX), and Microsoft Excel</strong> with 3+ years of remote operations, KPI tracking, and reporting experience (98%+ documentation accuracy). Proven ability to audit large datasets, build star-schema models, reconcile metrics identically across tools, and present clear recommendations.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical &amp; Analytical Skills</h2>
+      <ul class="skills-list">
+        <li><strong>Analytics &amp; BI:</strong> SQL (SQLite schema design, CTEs, window functions, integrity checks), Power BI (star schema, DAX measures, Power Query), Microsoft Excel (reconciliation workbooks, lookup/conditional formulas, pivot tables)</li>
+        <li><strong>Programming &amp; Visualisation:</strong> Python (pandas, NumPy, matplotlib, seaborn, openpyxl), automated QA pipelines, time-series &amp; mix analysis</li>
+        <li><strong>Operations &amp; Communication:</strong> KPI reporting, Google Workspace, CRM documentation, Slack, Trello, Notion, executive support</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data Analytics Projects</h2>
+
+      <div class="item-head">
+        <span class="item-title">Olist E-Commerce: Full-Stack Marketplace Analytics</span>
+        <span class="item-meta">SQL · Excel · Power BI · Python</span>
+      </div>
+      <div class="item-sub">
+        <a href="https://github.com/chidumebiodoh123-cloud/olist-ecommerce-analytics">github.com/chidumebiodoh123-cloud/olist-ecommerce-analytics</a>
+      </div>
+      <ul>
+        <li>Built a Python ETL pipeline into an 8-table SQLite star schema covering <strong>98,199 revenue orders</strong> (<strong>R$13.49M revenue</strong>, <strong>R$2.24M freight</strong>, <strong>R$137.42 AOV</strong>), passing 15 integrity checks and preventing a +4.5% payment-item join inflation bug.</li>
+        <li>Reconciled 7 headline KPIs identically across SQL, Excel formulas, and Power BI DAX; built a 3-page Power BI report showing late deliveries (6.7% of orders) drive <strong>32.5% of 1–2 star reviews</strong> (score drops 4.29 on-time to 1.70 when &gt;7 days late) and top 10% sellers hold <strong>67.5%</strong> of revenue.</li>
+      </ul>
+
+      <div class="item-head">
+        <span class="item-title">US Retail Sales: 35-Year Exploratory Data Analysis (1992–Sep 2026)</span>
+        <span class="item-meta">Python · pandas · seaborn</span>
+      </div>
+      <div class="item-sub">
+        <a href="https://github.com/chidumebiodoh123-cloud/census-retail-eda">github.com/chidumebiodoh123-cloud/census-retail-eda</a>
+      </div>
+      <ul>
+        <li>Reshaped 35 annual U.S. Census MRTS Excel sheets into a tidy time series, validating all <strong>2,094 yearly totals</strong> against published figures and isolating 13 non-overlapping subsectors.</li>
+        <li>Quantified post-2019 growth (<strong>+41.8%</strong> total vs. <strong>+103.5%</strong> nonstore / +5.0 pp share), compared 2020 (-22.1%, 6-month recovery) vs. 2008 (-13.0%, 41-month recovery), and mapped category seasonality across 8 charts.</li>
+      </ul>
+
+      <div class="item-head">
+        <span class="item-title">UK Online Retail: Data Cleaning &amp; Financial Reconciliation</span>
+        <span class="item-meta">Python · openpyxl · Excel</span>
+      </div>
+      <div class="item-sub">
+        <a href="https://github.com/chidumebiodoh123-cloud/online-retail-data-cleaning">github.com/chidumebiodoh123-cloud/online-retail-data-cleaning</a>
+      </div>
+      <ul>
+        <li>Audited <strong>541,909</strong> UCI transaction rows, isolating <strong>5,268 exact duplicates</strong> (GBP 21,740.98), 135,080 missing CustomerIDs, 1,336 stock write-offs, and 2,903 fee lines into 22 logged rules and 12/12 passing QA checks, reconciling clean totals (<strong>GBP 9,726,006.95</strong>) to the penny in Excel.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <div class="item-head">
+        <span class="item-title">Virtual Assistant — Herbworldplus</span>
+        <span class="item-meta">Remote · Apr 2024 – Jan 2025</span>
+      </div>
+      <ul>
+        <li>Prepared executive reports, research briefs, and presentations while maintaining cloud records with <strong>98%+ data accuracy</strong>; coordinated schedules, inbox workflows, and cross-team task tracking.</li>
+      </ul>
+
+      <div class="item-head">
+        <span class="item-title">High School Teacher — Graceland Secondary School</span>
+        <span class="item-meta">On-site · Sep 2023 – 2025</span>
+      </div>
+      <ul>
+        <li>Planned structured lessons, evaluated student performance across assignments and exams, and delivered data-backed academic feedback to students, parents, and school administrators.</li>
+      </ul>
+
+      <div class="item-head">
+        <span class="item-title">Social Media Manager — Yoyastribe</span>
+        <span class="item-meta">Remote · Aug 2022 – Dec 2023</span>
+      </div>
+      <ul>
+        <li>Tracked campaign KPIs across five social platforms and compiled monthly performance reports with actionable insights to improve audience engagement, lead generation, and paid campaign ROI.</li>
+      </ul>
+    </section>
+
+    <section style="margin-bottom: 0;">
+      <h2>Education &amp; Selected Certifications</h2>
+      <div class="item-head">
+        <span class="item-title">Doctor of Pharmacy (D.Pharm) — University of Nigeria, Nsukka (UNN)</span>
+        <span class="item-meta">2021 – 2027 (Expected)</span>
+      </div>
+      <div class="item-sub">
+        <strong>Certifications:</strong> HarvardX 1962USRx Prescription Drug Regulation, Cost &amp; Access (2022) · UC San Diego CSE167x Computer Graphics (2020) · ISPOR Health Week 1000 (2024) · Rotaract Club of UNN Youth &amp; International Service Certificates (2026) · English (Fluent)
+      </div>
+    </section>
+  </main>
+</body>
+</html>
