@@ -32,10 +32,20 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         });
       },
-      { rootMargin: "-30% 0px -55% 0px" }
+      { rootMargin: "-25% 0px -60% 0px" }
     );
     sections.forEach((sec) => observer.observe(sec));
   }
+
+  // Toggle label text when expanding/collapsing project case study details
+  document.querySelectorAll(".project-details").forEach((details) => {
+    const labelSpan = details.querySelector(".details-toggle span:first-child");
+    if (!labelSpan) return;
+    const closedText = labelSpan.textContent;
+    details.addEventListener("toggle", () => {
+      labelSpan.textContent = details.open ? "Hide case study details" : closedText;
+    });
+  });
 
   // Code Terminal Tabs
   const codeDisplay = document.getElementById("codeDisplay");
