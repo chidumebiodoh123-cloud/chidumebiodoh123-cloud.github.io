@@ -55,6 +55,20 @@ WHERE delivery_valid = 1
 GROUP BY delivery_bucket
 ORDER BY MIN(days_late);`,
 
+    mysql: `-- Pharmacy Sales (db_pharmacy): staging load & category audit
+USE db_pharmacy;
+
+SELECT
+    p.\`type\` AS product_type,
+    COUNT(DISTINCT p.\`product id\`) AS products,
+    ROUND(SUM(d.qty * d.\`selling price\`), 2) AS revenue,
+    ROUND(SUM(d.qty * (d.\`selling price\` - d.\`purchase price\`)), 2) AS gross_profit
+FROM det_sales AS d
+JOIN ms_product AS p
+    ON d.\`product id\` = p.\`product id\`
+GROUP BY p.\`type\`
+ORDER BY revenue DESC;`,
+
     python: `# Online Retail: type enforcement, deduplication & monetary reconciliation
 raw = pd.read_excel(RAW_PATH, sheet_name="Online Retail", dtype=object)
 raw.insert(0, "RawRowID", np.arange(2, len(raw) + 2))
@@ -67,7 +81,11 @@ clean = df[~dup_mask].copy()
 # Reconcile raw = clean + removed_duplicates to the penny
 assert round(raw_total, 2) == round(clean_total + dup_total, 2)`,
 
-    dax: `// Olist Power BI _Measures: blank scores excluded explicitly
+    dax: `// Pharmacy Sales & Olist _Measures: verified against SQL totals
+Total Revenue = SUMX ( det_sales, det_sales[qty] * det_sales[selling price] )
+Gross Profit Margin = DIVIDE ( [Total Revenue] - [Total Cost], [Total Revenue], 0 )
+
+// Olist Power BI: blank review scores excluded explicitly
 % 1-2 Star =
 DIVIDE (
     CALCULATE (

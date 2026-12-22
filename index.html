@@ -105,6 +105,11 @@
         <!-- Dataset Scale Ledger (clean hairline layout, no card boxes) -->
         <div class="scale-ledger" aria-label="Portfolio dataset scope">
           <div class="ledger-item">
+            <span class="ledger-label">Pharmacy Sales</span>
+            <strong class="ledger-val">918,353 rows</strong>
+            <span class="ledger-note">14.66B revenue across 4 MySQL tables</span>
+          </div>
+          <div class="ledger-item">
             <span class="ledger-label">Olist Marketplace</span>
             <strong class="ledger-val">98,199 orders</strong>
             <span class="ledger-note">R$13.49M across 8 SQLite tables</span>
@@ -149,9 +154,83 @@
           <div>
             <div class="eyebrow">02 / Case Studies</div>
             <h2 class="section-title">Selected Analytics Projects</h2>
-            <p class="section-sub">Three end-to-end projects covering relational modeling, time-series exploration, and transaction-level financial reconciliation.</p>
+            <p class="section-sub">Four end-to-end projects covering pharmacy profitability &amp; relational modeling, e-commerce logistics, time-series exploration, and transaction-level financial reconciliation.</p>
           </div>
         </div>
+
+        <!-- Project 1: Pharmacy Sales Data Analysis -->
+        <article class="project-card">
+          <div class="project-top">
+            <div>
+              <div class="tag-row">
+                <span class="tool-tag">MySQL</span>
+                <span class="tool-tag">Power BI (DAX)</span>
+                <span class="tool-tag">Power Query</span>
+                <span class="tool-tag">Pharmacy Analytics</span>
+              </div>
+              <h3>Pharmacy Sales Analytics: Profitability, Margin &amp; Customer Mix</h3>
+            </div>
+            <a class="btn btn-outline btn-sm" href="https://github.com/chidumebiodoh123-cloud/pharmacy-sales-analytics" target="_blank" rel="noopener noreferrer">View GitHub Repo ↗</a>
+          </div>
+
+          <div class="project-3col">
+            <div class="project-box">
+              <h4>Business Question</h4>
+              <p>Which products, dosage forms, and buyers drive revenue and gross profit across 918,353 pharmacy records, and where are margins leaking?</p>
+            </div>
+            <div class="project-box">
+              <h4>Data Hygiene &amp; Modeling</h4>
+              <p>Standardized schema in MySQL (<code>db_pharmacy</code>), removed duplicates and zero/negative quantities, verified zero orphan product keys, kept <code>det_sales</code> and <code>transaction</code> decoupled in Power BI to prevent double-counting, and reconciled 6 DAX KPIs to SQL.</p>
+            </div>
+            <div class="project-box">
+              <h4>Findings &amp; Actions</h4>
+              <ul>
+                <li><strong>14.66B revenue</strong>, <strong>3.67B gross profit</strong> (<strong>25.04% margin</strong>) across <strong>124,942 prescriptions</strong> and <strong>4.05M units</strong>.</li>
+                <li><strong>Herceptin 440 mg/20</strong> led revenue (1.15B) &amp; profit (314.17M); <strong>Metformin 500 mg</strong> led volume (140,891 units); Customer <code>001</code> generated <strong>40.78%</strong> of revenue.</li>
+                <li>Flagged <code>gram</code>-unit gross losses (~3.37M) and <strong>Neurodex FC komb</strong> (23.02% margin) for pricing/cost audit.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="gallery-2">
+            <figure class="figure-tile">
+              <button class="figure-btn" type="button" data-lightbox-src="assets/pharm-executive-overview.png" data-lightbox-title="Pharmacy Power BI — Executive Overview" data-lightbox-desc="14.65bn revenue, 3.67bn gross profit, 25.04% margin, monthly trend, and top product/manufacturer mix.">
+                <img src="assets/pharm-executive-overview.png" alt="Pharmacy Power BI Executive Overview">
+              </button>
+              <figcaption class="figure-caption">
+                <span>1. Executive Overview</span>
+                <span>Zoom ↗</span>
+              </figcaption>
+            </figure>
+            <figure class="figure-tile">
+              <button class="figure-btn" type="button" data-lightbox-src="assets/pharm-product-performance.png" data-lightbox-title="Pharmacy Power BI — Product Performance" data-lightbox-desc="Top 10 products by revenue, gross profit, and unit volume alongside SKU margin detail table.">
+                <img src="assets/pharm-product-performance.png" alt="Pharmacy Power BI Product Performance">
+              </button>
+              <figcaption class="figure-caption">
+                <span>2. Product Performance</span>
+                <span>Zoom ↗</span>
+              </figcaption>
+            </figure>
+            <figure class="figure-tile">
+              <button class="figure-btn" type="button" data-lightbox-src="assets/pharm-sales-trends.png" data-lightbox-title="Pharmacy Power BI — Sales Trends" data-lightbox-desc="Monthly revenue & profit peaks (Sep 2015), prescription peak (Oct 2015), weekday and hourly patterns.">
+                <img src="assets/pharm-sales-trends.png" alt="Pharmacy Power BI Sales Trends">
+              </button>
+              <figcaption class="figure-caption">
+                <span>3. Sales Trends</span>
+                <span>Zoom ↗</span>
+              </figcaption>
+            </figure>
+            <figure class="figure-tile">
+              <button class="figure-btn" type="button" data-lightbox-src="assets/pharm-customer-analysis.png" data-lightbox-title="Pharmacy Power BI — Customer Analysis" data-lightbox-desc="Customer 001 accounts for 40.78% of revenue across 38,150 prescriptions out of ~56K customers.">
+                <img src="assets/pharm-customer-analysis.png" alt="Pharmacy Power BI Customer Analysis">
+              </button>
+              <figcaption class="figure-caption">
+                <span>4. Customer Analysis</span>
+                <span>Zoom ↗</span>
+              </figcaption>
+            </figure>
+          </div>
+        </article>
 
         <!-- Project 1: Olist -->
         <article class="project-card">
@@ -414,6 +493,7 @@
           <div class="terminal-top">
             <div class="terminal-tabs" role="tablist" aria-label="Project code samples">
               <button class="tab-btn active" type="button" data-code="sql">03_kpi_queries.sql</button>
+              <button class="tab-btn" type="button" data-code="mysql">db_pharmacy.sql</button>
               <button class="tab-btn" type="button" data-code="python">clean_online_retail.py</button>
               <button class="tab-btn" type="button" data-code="dax">Measures.dax</button>
               <button class="tab-btn" type="button" data-code="excel">Reconciliation.xlsx</button>
@@ -437,7 +517,7 @@
           <div class="bento-card">
             <h3>Technical Stack</h3>
             <div class="pill-list">
-              <span class="skill-pill">SQL (SQLite, CTEs, Window Functions)</span>
+              <span class="skill-pill">SQL (MySQL, SQLite, CTEs, Window Functions)</span>
               <span class="skill-pill">Power BI (DAX, Power Query, Star Schema)</span>
               <span class="skill-pill">Python (pandas, NumPy, openpyxl)</span>
               <span class="skill-pill">matplotlib &amp; seaborn</span>
@@ -452,7 +532,6 @@
             <h3>Professional Experience</h3>
             <ul>
               <li><strong>Virtual Assistant · Herbworldplus</strong> (Remote, 2024–2025) — Executive reports, research briefs, cloud records at 98%+ accuracy.</li>
-              <li><strong>High School Teacher · Graceland Secondary</strong> (2023–2025) — Structured assessment, exam analytics, and parent/admin reporting.</li>
               <li><strong>Social Media Manager · Yoyastribe</strong> (Remote, 2022–2023) — Tracked campaign KPIs and compiled monthly performance reports.</li>
             </ul>
           </div>
